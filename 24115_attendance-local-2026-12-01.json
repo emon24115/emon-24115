@@ -1,0 +1,261 @@
+{
+  "format": 1,
+  "revision": 16,
+  "school": "専門学校ニホン国際ITカレッジ",
+  "students": [
+    {
+      "id": "e519efb7-a9ec-413f-8197-7ef1d779232c",
+      "number": "24115",
+      "name": "emon",
+      "kana": "イモン",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "7f2e4e4c-ee27-4050-a159-714225cd20ed",
+          "classId": "558e713a-563e-4ff1-b690-ab26acb45c8d",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "17d2c194-9522-4b87-8968-24c56b690d91",
+      "number": "24129",
+      "name": "jahidul",
+      "kana": "ジャヒドゥル",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "44ffda53-071f-4775-b6af-b63a5e402922",
+          "classId": "558e713a-563e-4ff1-b690-ab26acb45c8d",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    },
+    {
+      "id": "4a465ca3-abd6-40e2-80db-77f0df80acc1",
+      "number": "24136",
+      "name": "sazib",
+      "kana": "サジブ",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "4b8af885-a79d-4583-b658-adcd455a2ada",
+          "classId": "558e713a-563e-4ff1-b690-ab26acb45c8d",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": []
+    }
+  ],
+  "classes": [
+    {
+      "id": "558e713a-563e-4ff1-b690-ab26acb45c8d",
+      "name": "3-1",
+      "year": "2026"
+    },
+    {
+      "id": "e7a172dc-82d9-4244-9c61-0749b801c25a",
+      "name": "life",
+      "year": "2026"
+    },
+    {
+      "id": "4df9a240-b197-4860-8abe-438f0f757b7b",
+      "name": "death",
+      "year": "2026"
+    }
+  ],
+  "subjects": [],
+  "lessons": [],
+  "attendance": {},
+  "holidays": [],
+  "users": [
+    {
+      "id": "admin",
+      "login": "admin",
+      "name": "管理者（確認用）",
+      "role": "admin",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "office",
+      "login": "office",
+      "name": "教務（確認用）",
+      "role": "office",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "teacher",
+      "login": "teacher",
+      "name": "教員（確認用）",
+      "role": "teacher",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "8fe95b36-5769-4280-a80d-44bc22d84c4c",
+      "time": "2026-12-01T06:51:04.333Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "JSON読込",
+      "target": "all",
+      "before": null,
+      "after": {
+        "students": 0,
+        "lessons": 0
+      },
+      "reason": "確認して復元"
+    },
+    {
+      "id": "a148463b-a252-498b-9528-617a064c76e7",
+      "time": "2026-12-01T06:51:40.556Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "558e713a-563e-4ff1-b690-ab26acb45c8d",
+      "before": null,
+      "after": {
+        "id": "558e713a-563e-4ff1-b690-ab26acb45c8d",
+        "name": "3-1",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "b3f68a48-b696-4e5e-8156-3923dcfdf1d0",
+      "time": "2026-12-01T06:51:49.440Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "e7a172dc-82d9-4244-9c61-0749b801c25a",
+      "before": null,
+      "after": {
+        "id": "e7a172dc-82d9-4244-9c61-0749b801c25a",
+        "name": "life",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "a4dc952c-36d7-4607-bdce-64a0cb047232",
+      "time": "2026-12-01T06:51:52.344Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "4df9a240-b197-4860-8abe-438f0f757b7b",
+      "before": null,
+      "after": {
+        "id": "4df9a240-b197-4860-8abe-438f0f757b7b",
+        "name": "death",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "d67579ff-e4ec-4431-986a-003c7b4993b1",
+      "time": "2026-12-01T06:55:30.119Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "e519efb7-a9ec-413f-8197-7ef1d779232c",
+      "before": null,
+      "after": {
+        "id": "e519efb7-a9ec-413f-8197-7ef1d779232c",
+        "number": "24115",
+        "name": "emon",
+        "kana": "イモン",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "7f2e4e4c-ee27-4050-a159-714225cd20ed",
+            "classId": "558e713a-563e-4ff1-b690-ab26acb45c8d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "3364b2cd-63b7-4740-be0d-cabd3fc58429",
+      "time": "2026-12-01T06:55:51.357Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "17d2c194-9522-4b87-8968-24c56b690d91",
+      "before": null,
+      "after": {
+        "id": "17d2c194-9522-4b87-8968-24c56b690d91",
+        "number": "24129",
+        "name": "jahidul",
+        "kana": "ジャヒドゥル",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "44ffda53-071f-4775-b6af-b63a5e402922",
+            "classId": "558e713a-563e-4ff1-b690-ab26acb45c8d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "aa25c0b4-ce49-4ba1-a374-ea504c0f11c3",
+      "time": "2026-12-01T06:56:16.757Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "4a465ca3-abd6-40e2-80db-77f0df80acc1",
+      "before": null,
+      "after": {
+        "id": "4a465ca3-abd6-40e2-80db-77f0df80acc1",
+        "number": "24136",
+        "name": "sazib",
+        "kana": "サジブ",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "4b8af885-a79d-4583-b658-adcd455a2ada",
+            "classId": "558e713a-563e-4ff1-b690-ab26acb45c8d",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": []
+      },
+      "reason": ""
+    }
+  ],
+  "closures": [],
+  "rules": [
+    {
+      "id": "v1",
+      "start": "2000-01-01",
+      "lateEvery": 3
+    }
+  ],
+  "periods": [
+    "AM1",
+    "AM2",
+    "PM1",
+    "PM2"
+  ],
+  "teacherEditOthers": false,
+  "backupDir": "JSONファイルとして保存",
+  "checklist": {}
+}
